@@ -2,7 +2,7 @@
 
 MealFinder is a decoupled, full-stack meal planning and macro tracking web application. Originally built with vanilla HTML/CSS/JS, V3.0 migrates the client to a responsive **React (Vite) + Tailwind CSS + Framer Motion** single-page application connected to a **Flask + Supabase (PostgreSQL)** REST API.
 
-**Live Demo:** `https://meal-finder-one-xi.vercel.app/`  
+**Live Demo:** https://meal-finder-one-xi.vercel.app/
 **Repository:** https://github.com/Kio-1/MealFinder
 
 ---
